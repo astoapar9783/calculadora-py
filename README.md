@@ -23,7 +23,7 @@ print(dividir(15, 3))    # 5.0
 
 | Función       | Descripción                        |
 |---------------|------------------------------------|
-| `sumar`       | Suma dos numeros                   |
+| `sumar`       | Suma dos números                   |
 | `restar`      | Resta el segundo número al primero |
 | `multiplicar` | Multiplica dos números             |
 | `dividir`     | Divide el primero entre el segundo |
